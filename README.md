@@ -50,7 +50,7 @@
 
 <img src="https://skillicons.dev/icons?i=ps,ai,pr,ae,figma&theme=light" height="48" alt="Photoshop, Illustrator, Premiere Pro, After Effects, Figma">
 
-<p><img src="https://img.shields.io/badge/InDesign-403A33?style=flat-square" height="34" alt="InDesign"> <img src="https://img.shields.io/badge/DaVinci%20Resolve-403A33?style=flat-square&logo=davinciresolve&logoColor=E5E1DC" height="34" alt="DaVinci Resolve"></p>
+<p><img src="https://img.shields.io/badge/Lightroom-403A33?style=flat-square" height="34" alt="Lightroom"> <img src="https://img.shields.io/badge/InDesign-403A33?style=flat-square" height="34" alt="InDesign"> <img src="https://img.shields.io/badge/DaVinci%20Resolve-403A33?style=flat-square&logo=davinciresolve&logoColor=E5E1DC" height="34" alt="DaVinci Resolve"></p>
 
 ---
 
