@@ -32,7 +32,7 @@
 
 #### Програмиране
 
-<img src="https://skillicons.dev/icons?i=swift,flutter,js,nodejs,html,css&theme=light" height="48" alt="Swift, Flutter, JavaScript, Node.js, HTML, CSS">
+<img src="https://skillicons.dev/icons?i=swift,flutter,cs,dotnet,js,nodejs,html,css,wordpress&theme=light" height="48" alt="Swift, Flutter, C#, .NET, JavaScript, Node.js, HTML, CSS, WordPress">
 
 #### Системи и инструменти
 
@@ -46,7 +46,11 @@
 
 <p><img src="https://img.shields.io/badge/Logic%20Pro-403A33?style=flat-square&logo=apple&logoColor=E5E1DC" height="34" alt="Logic Pro"> <img src="https://img.shields.io/badge/Waves-403A33?style=flat-square" height="34" alt="Waves"> <img src="https://img.shields.io/badge/Allen%20%26%20Heath%20%C2%B7%20dLive%2C%20iLive%2C%20Avantis%2C%20SQ%2C%20QU-403A33?style=flat-square" height="34" alt="Allen & Heath · dLive, iLive, Avantis, SQ, QU"> <img src="https://img.shields.io/badge/Midas%20%D0%B8%20Behringer%20%C2%B7%20X32%2C%20M32%2C%20Wing-403A33?style=flat-square" height="34" alt="Midas и Behringer · X32, M32, Wing"> <img src="https://img.shields.io/badge/DiGiCo-403A33?style=flat-square" height="34" alt="DiGiCo"> <img src="https://img.shields.io/badge/Blackmagic%20Design-403A33?style=flat-square&logo=blackmagicdesign&logoColor=E5E1DC" height="34" alt="Blackmagic Design"> <img src="https://img.shields.io/badge/PreSonus-403A33?style=flat-square" height="34" alt="PreSonus"> <img src="https://img.shields.io/badge/Ableton-403A33?style=flat-square" height="34" alt="Ableton"> <img src="https://img.shields.io/badge/Dante-403A33?style=flat-square" height="34" alt="Dante"> <img src="https://img.shields.io/badge/DMX%20%D0%B8%20Art--Net-403A33?style=flat-square" height="34" alt="DMX и Art-Net"></p>
 
-Графичен дизайн · фотография
+#### Дизайн, видео и фотография
+
+<img src="https://skillicons.dev/icons?i=ps,ai,pr,ae,figma&theme=light" height="48" alt="Photoshop, Illustrator, Premiere Pro, After Effects, Figma">
+
+<p><img src="https://img.shields.io/badge/InDesign-403A33?style=flat-square" height="34" alt="InDesign"> <img src="https://img.shields.io/badge/DaVinci%20Resolve-403A33?style=flat-square&logo=davinciresolve&logoColor=E5E1DC" height="34" alt="DaVinci Resolve"></p>
 
 ---
 
