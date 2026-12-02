@@ -2,7 +2,6 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=bulgariamen&show_icons=true&count_private=true&hide_border=true&bg_color=2B2118&title_color=F7F5F4&text_color=E5E1DC&icon_color=E5E1DC&custom_title=Активност%20в%20GitHub">
-  <img src="https://github-readme-stats.vercel.app/api?username=bulgariamen&show_icons=true&count_private=true&hide_border=true&bg_color=F2F0ED&title_color=5C704A&text_color=403A33&icon_color=5C704A&custom_title=Активност%20в%20GitHub" alt="Статистика в GitHub">
 </picture>
 
 ---
