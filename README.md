@@ -1,9 +1,5 @@
 ## Здравей, аз съм Димитър Девинизов
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=bulgariamen&show_icons=true&count_private=true&hide_border=true&bg_color=2B2118&title_color=F7F5F4&text_color=E5E1DC&icon_color=E5E1DC&custom_title=Активност%20в%20GitHub">
-</picture>
-
 ---
 
 ### За мен
